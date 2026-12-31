@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Request a Quote</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Work+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "error": "#ba1a1a",
+            "on-tertiary-fixed-variant": "#60410c",
+            "surface": "#f7f9fb",
+            "inverse-on-surface": "#eff1f3",
+            "error-container": "#ffdad6",
+            "primary-container": "#1e3a5f",
+            "on-primary-fixed": "#001c3b",
+            "surface-tint": "#455f87",
+            "secondary-fixed": "#d5e3fc",
+            "on-error": "#ffffff",
+            "outline-variant": "#c4c6cf",
+            "surface-variant": "#e0e3e5",
+            "primary-fixed-dim": "#adc8f5",
+            "on-tertiary-fixed": "#291800",
+            "outline": "#74777f",
+            "on-surface-variant": "#43474e",
+            "surface-container-highest": "#e0e3e5",
+            "on-secondary-fixed": "#0d1c2e",
+            "tertiary-fixed-dim": "#edbf7f",
+            "primary": "#022448",
+            "on-tertiary": "#ffffff",
+            "secondary-fixed-dim": "#b9c7df",
+            "surface-dim": "#d8dadc",
+            "on-tertiary-container": "#c69b5f",
+            "on-surface": "#191c1e",
+            "surface-container": "#eceef0",
+            "tertiary-fixed": "#ffddb2",
+            "tertiary-container": "#503300",
+            "secondary": "#515f74",
+            "inverse-primary": "#adc8f5",
+            "on-primary-container": "#8aa4cf",
+            "surface-bright": "#f7f9fb",
+            "inverse-surface": "#2d3133",
+            "on-secondary-container": "#57657a",
+            "surface-container-low": "#f2f4f6",
+            "on-primary": "#ffffff",
+            "on-primary-fixed-variant": "#2d486d",
+            "on-background": "#191c1e",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e6e8ea",
+            "tertiary": "#341f00",
+            "on-error-container": "#93000a",
+            "secondary-container": "#d5e3fc",
+            "on-secondary-fixed-variant": "#3a485b",
+            "primary-fixed": "#d5e3ff",
+            "background": "#f7f9fb",
+            "on-secondary": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem",
+            "margin": "1rem",
+            "gutter": "1rem",
+            "space-xl": "2rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Inter"],
+            "headline-md": ["Work Sans"],
+            "label-lg": ["Inter"],
+            "headline-lg": ["Work Sans"],
+            "title-md": ["Inter"],
+            "body-md": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-lg-mobile": ["Work Sans"],
+            "headline-sm": ["Work Sans"],
+            "label-md": ["Inter"],
+            "title-lg": ["Work Sans"]
+          },
+          "fontSize": {
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-lg": ["16px", { "lineHeight": "20px", "fontWeight": "500" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+            "title-lg": ["18px", { "lineHeight": "24px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col pb-24">
+<!-- TopAppBar -->
+<header class="bg-surface-container-lowest dark:bg-inverse-surface flex justify-between items-center w-full px-4 min-h-12 sticky top-0 z-40">
+<div class="flex items-center gap-3 py-3">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary" data-icon="plumbing">plumbing</span>
+<h1 class="font-title-lg text-title-lg font-bold tracking-tight text-on-surface dark:text-inverse-on-surface">Request a Quote</h1>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-md mx-auto px-4 pt-6 pb-8">
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+      Tell us what you need done and we’ll follow up with a clear, no-obligation quote.
+    </p>
+<form class="space-y-5" id="quote-form" novalidate="">
+<!-- Name Field -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="name">
+          Name
+        </label>
+<input autocomplete="name" class="w-full min-h-12 px-3.5 py-2.5 bg-surface-container-lowest border border-outline-variant rounded-lg font-body-lg text-body-lg text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors" id="name" name="name" required="" type="text"/>
+</div>
+<!-- Phone Field -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="phone">
+          Phone
+        </label>
+<input autocomplete="tel" class="w-full min-h-12 px-3.5 py-2.5 bg-surface-container-lowest border border-outline-variant rounded-lg font-body-lg text-body-lg text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors" id="phone" name="phone" required="" type="tel"/>
+</div>
+<!-- What the job is Field -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="job-description">
+          What the job is
+        </label>
+<textarea class="w-full px-3.5 py-3 bg-surface-container-lowest border border-outline-variant rounded-lg font-body-lg text-body-lg text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors resize-y" id="job-description" name="job-description" placeholder="e.g., leaking kitchen tap, blocked drain, hot water cylinder check" required="" rows="4"></textarea>
+</div>
+<!-- Submit Button -->
+<div class="pt-2">
+<button class="w-full min-h-12 px-4 py-3 bg-primary-container text-on-primary font-label-lg text-label-lg rounded-lg active:scale-[0.98] transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary-container focus:ring-offset-2" type="submit">
+          Submit Quote Request
+        </button>
+</div>
+</form>
+<!-- Subtle inline confirmation state -->
+<div class="hidden mt-6 p-4 bg-surface-container-lowest border border-outline-variant rounded-xl" id="quote-confirmation">
+<p class="font-title-md text-title-md text-on-surface mb-1">Quote request received</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Thank you. We’ll review your details and follow up shortly.</p>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav aria-label="Primary" class="bg-surface-container-lowest dark:bg-inverse-surface fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-1.5 min-h-12 md:hidden">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-2 hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface active:scale-[0.98] transition-all duration-150 rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Home</span>
+</a>
+<a aria-current="page" class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary text-on-primary-container dark:text-on-primary rounded-xl px-4 py-2 active:scale-[0.98] transition-all duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="request_quote">request_quote</span>
+<span class="font-label-sm text-label-sm mt-0.5">Quote</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-2 hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface active:scale-[0.98] transition-all duration-150 rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+<span class="font-label-sm text-label-sm mt-0.5">Appointments</span>
+</a>
+</nav>
+<script>
+    document.getElementById('quote-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (this.checkValidity()) {
+        document.getElementById('quote-confirmation').classList.remove('hidden');
+        this.reset();
+      } else {
+        this.reportValidity();
+      }
+    });
+  </script>
+</body></html>
